@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book a growth audit · Untitled Project</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B120E'/><text x='16' y='21.5' font-family='Georgia,serif' font-size='15' fill='%23F2F0EA' text-anchor='middle'>UP</text></svg>">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/instrument-serif-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/open-sans-normal-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/flora-bg.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="../scrollcraft.css">
+<link rel="stylesheet" href="../site.css">
+<script>
+  (function () {
+    var r = document.documentElement, from = null;
+    try { from = sessionStorage.getItem('up-curtain'); sessionStorage.removeItem('up-curtain'); } catch (e) {}
+    r.classList.add('js', 'cur-on');
+    var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+    if (from === 'closed' || nav.type === 'back_forward') r.classList.add('cur-quick'); /* came through the curtain or pressed Back: no loading line */
+  })();
+</script>
+</head>
+<body>
+<div class="curtain" aria-hidden="true">
+  <div class="curtain__half curtain__half--l"></div>
+  <div class="curtain__half curtain__half--r"></div>
+  <div class="curtain__mark">
+    <span class="curtain__ring"><span class="curtain__initials">UP</span></span>
+    <span class="curtain__line"><span class="curtain__fill"></span></span>
+  </div>
+</div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span class="progress__fill"></span><span class="progress__spark"></span></div>
+
+<!-- The calendar is GHL's booking widget (live calendar "my-growth-audit"). Its glass styling lives in the calendar's own
+     custom-code box in GHL (growth-partner/own-account/booking-page-embed.html), so it carries into this iframe.
+     form_embed.js is GHL's resizer: it grows the iframe to the widget's height. The curtain reopens once the iframe has loaded. -->
+<main class="book">
+  <!-- src is set below so the Services qualifier answers (sessionStorage "upQual") can prefill the calendar's trade and "hoping to fix" dropdowns. -->
+  <iframe class="book__frame" id="my-growth-audit_booking" title="Book a growth audit"></iframe>
+  <script>
+    (function () {
+      var u = 'https://api.leadconnectorhq.com/widget/bookings/my-growth-audit', q = [];
+      try {
+        var a = JSON.parse(sessionStorage.getItem('upQual') || 'null') || {};
+        if (a.trade) q.push('business_trade=' + encodeURIComponent(a.trade));
+        if (a.fix) q.push('what_are_you_hoping_to_fix=' + encodeURIComponent(a.fix));
+      } catch (e) {}
+      document.getElementById('my-growth-audit_booking').src = u + (q.length ? '?' + q.join('&') : '');
+    })();
+  </script>
+  <noscript><a href="https://api.leadconnectorhq.com/widget/bookings/my-growth-audit">Open the booking calendar</a></noscript>
+  <header class="site-top"><a class="btn-talk top-talk top-home top-home--solo" href="../" data-curtain aria-label="Home"><span class="btn-talk__dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span><span class="btn-talk__label" aria-hidden="true"><span>Home</span><span>Home</span></span></a></header>
+</main>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>

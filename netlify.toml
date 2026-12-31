@@ -1,0 +1,44 @@
+# Netlify settings for the Untitled Project site.
+# Deploy the CLEAN folder made by tools/deploy/make_dist.py (it leaves out previews, drafts and backups),
+# not this working folder.
+[build]
+  publish = "."
+
+# One host: send www to the bare domain, and https is forced by Netlify automatically.
+# ASSUMPTION: the live domain is untitledproject.nz. Change both lines if it is different.
+[[redirects]]
+  from = "https://www.untitledproject.nz/*"
+  to = "https://untitledproject.nz/:splat"
+  status = 301
+  force = true
+
+# /index.html is the same page as /
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+
+# Old or guessed URLs go to the real page, not a 404.
+[[redirects]]
+  from = "/services/lead-lifecycle"
+  to = "/services/lead-lifecycle-system/"
+  status = 301
+[[redirects]]
+  from = "/services/ai-employees"
+  to = "/services/ai-employee-systems/"
+  status = 301
+
+# Pretty URLs: Netlify serves /services/ for /services without a redirect rule, so none is needed.
+
+[build.processing]
+  skip_processing = false
+[build.processing.css]
+  bundle = false
+  minify = true   # smaller files for the same look; Netlify also compresses (brotli) automatically
+[build.processing.js]
+  bundle = false
+  minify = true
+[build.processing.html]
+  pretty_urls = true
+[build.processing.images]
+  compress = true

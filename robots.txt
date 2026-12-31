@@ -1,0 +1,24 @@
+# Untitled Project. Search engines and AI assistants are welcome: we want to be found and cited.
+User-agent: *
+Allow: /
+Disallow: /book/
+
+# AI crawlers (explicit, so the choice is on record)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://untitledproject.nz/sitemap.xml

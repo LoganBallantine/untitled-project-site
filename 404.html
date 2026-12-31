@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | Untitled Project</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B120E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/instrument-serif-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/open-sans-normal-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/scrollcraft.css">
+<link rel="stylesheet" href="/site.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #0B120E; overflow: hidden; }
+  .nf { position: relative; min-height: 100svh; display: grid; place-items: center; overflow: hidden; isolation: isolate; text-align: center; }
+  /* the home page photo, blurred: the three hero planes stacked */
+  .nf__bg { position: absolute; inset: -6%; z-index: -2; filter: brightness(.95); }
+  .nf__bg img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+  .nf::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(70% 60% at 50% 50%, rgba(7,12,9,0), rgba(7,12,9,.5)); }
+  .nf__in { display: flex; flex-direction: column; align-items: center; gap: clamp(14px, 3vh, 28px); padding: 24px; }
+  /* 404 starts whole, then the top half slips sideways: a page that has come apart */
+  .nf__num { position: relative; margin: 0; display: grid; font-family: var(--sc-font-display); font-weight: 400; font-size: clamp(10rem, 36vw, 30rem); line-height: .82; letter-spacing: .24em; color: var(--sc-accent); }
+  .nf__num span { padding-left: .24em; } /* balances the trailing letter-space so the digits sit centred */
+  .nf__num span { grid-area: 1 / 1; display: block; }
+  .nf__num .t { clip-path: inset(0 0 49% 0); animation: nf-slip 1.2s cubic-bezier(.65, 0, .2, 1) .5s both; }
+  .nf__num .b { clip-path: inset(51% 0 0 0); }
+  @keyframes nf-slip { from { transform: translateX(0); } to { transform: translateX(.17em); } }
+  .nf__msg { margin: 0; font-size: clamp(1.1rem, 1rem + .5vw, 1.4rem); font-weight: 600; letter-spacing: .02em; color: #F2F0EA; opacity: 0; animation: nf-in .8s ease 1.1s forwards; }
+  .nf .btn-talk { opacity: 0; animation: nf-in .8s ease 1.1s forwards; }
+  @keyframes nf-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .nf__num .t { animation: none; transform: translateX(.17em); } .nf__msg, .nf .btn-talk { animation: none; opacity: 1; } }
+</style>
+</head>
+<body>
+<main class="nf">
+  <div class="nf__bg" aria-hidden="true"><img src="/assets/flora-bg.webp" alt=""></div>
+  <div class="nf__in">
+    <h1 class="nf__num" aria-label="404"><span class="t" aria-hidden="true">404</span><span class="b" aria-hidden="true">404</span></h1>
+    <p class="nf__msg">Page not found</p>
+    <a class="btn-talk" href="/">
+      <span class="btn-talk__dot" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+      <span class="btn-talk__label"><span>Take me home</span><span aria-hidden="true">Country road</span></span>
+    </a>
+  </div>
+</main>
+</body>
+</html>

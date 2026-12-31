@@ -1,0 +1,19 @@
+# Untitled Project
+
+> AI growth partner built to maximise revenue and operational efficiency for NZ commercial and consumer companies. Systems are built and delivered in 7 business days, with a guarantee to increase one agreed number by an agreed target (we start from 30% and set it from your own numbers) in 90 days or keep working for free until it does.
+
+## Services
+- [All services](https://untitledproject.nz/services/): overview and how to choose
+- [Lead Lifecycle System](https://untitledproject.nz/services/lead-lifecycle-system/): One system that captures every enquiry, replies in a minute, follows up, wins past customers back and earns reviews. Built in 7 business days for NZ businesses.
+- [Revenue Growth Systems](https://untitledproject.nz/services/revenue-growth-systems/): AI lead generation, CRM and sales automation, database reactivation and a review and referral engine, built around the tools NZ businesses already use.
+- [AI Employee Systems](https://untitledproject.nz/services/ai-employee-systems/): AI teammates for NZ businesses: custom AI employees, voice assistants that answer calls, support AI and operations assistants, with a clear handoff to your people.
+- [Operations & Integration Systems](https://untitledproject.nz/services/operations-integration-systems/): Workflow automation, custom integrations, document and data automation and reporting dashboards that connect the tools NZ businesses already use.
+- [Custom AI Systems](https://untitledproject.nz/services/custom-ai-systems/): Custom AI systems built around one process in your business, connected to the tools you already use. Proposals, onboarding, invoices, support, hiring and more.
+
+## Company
+- [Home](https://untitledproject.nz/): what we do, client projects, FAQs and the founder
+- [About Logan Ballantine](https://untitledproject.nz/about/): the founder, his background in film and television, and how he works
+- [Privacy Policy](https://untitledproject.nz/privacy/)
+- [Terms of Service](https://untitledproject.nz/terms/)
+
+Contact: logan@untitledautomation.com. Based in Auckland, New Zealand.
